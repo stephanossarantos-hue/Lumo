@@ -23,7 +23,7 @@ function App() {
           <section>
             <h2 className="mb-4 text-2xl font-bold">For You</h2>
             <div className="flex h-[65vh] flex-col items-center justify-center rounded-2xl bg-[#211D2C]">
-              <span className="text-5xl">▶</span>
+              <span className="text-5xl">▶</hello>
               <h3 className="mt-4 text-xl font-bold">Your video feed</h3>
               <p className="mt-2 text-sm text-gray-400">
                 Videos will appear here.
